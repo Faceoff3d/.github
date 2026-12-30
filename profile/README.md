@@ -5,7 +5,8 @@ them and exports it. It is a head start that artists keep editing, not the finis
 
 - Website: https://faceoff3d.github.io
 - Licence: GPL-3.0-or-later
-- Status: the download is not released yet.
+- Download: [version 1.0.0 for Windows](https://github.com/Faceoff3d/faceoff/releases/latest)
+- Source: https://github.com/Faceoff3d/faceoff
 - Found a bug or have an idea? [Open an issue](https://github.com/Faceoff3d/faceoff3d.github.io/issues).
 
 Use only pictures of yourself or of people who agreed. Blender is a trademark of the Blender Foundation; this project
